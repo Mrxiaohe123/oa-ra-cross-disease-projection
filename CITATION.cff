@@ -1,21 +1,10 @@
 cff-version: 1.2.0
-message: Please cite the associated manuscript and this software release.
-title: OA–RA cross-disease transcriptional projection
+message: "Please cite the associated manuscript and this code archive when reuse is appropriate."
+title: "OA–RA cross-disease transcriptional projection"
 type: software
-license: MIT
-version: 1.0.0
-date-released: 2026-09-20
-repository-code: repository-code: https://github.com/Mrxiaohe123/oa-ra-cross-disease-projection
+version: 1.0.0-archive
+date-released: 2026-11-05
 authors:
-  - family-names: He
-    given-names: Qianyu
-  - family-names: Yan
-    given-names: Qi
-  - family-names: Chen
-    given-names: Boyi
-  - family-names: Huang
-    given-names: Liyuan
-  - family-names: Jing
-    given-names: Lin
-  - family-names: Cao
-    given-names: Wei
+  - family-names: "Author confirmation required"
+    given-names: ""
+abstract: "Traceable analysis scripts, frozen programme definitions, and plot-ready inputs for a study of study-source-sensitive immune associations of a rheumatoid arthritis-derived transcriptional score in osteoarthritis synovium."
